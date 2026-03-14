@@ -6,13 +6,49 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E559541C2F6567C5008D726E /* BluetoothManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E559541B2F6567C5008D726E /* BluetoothManager.swift */; };
+		E559541E2F6567D7008D726E /* DeviceMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E559541D2F6567D7008D726E /* DeviceMenuView.swift */; };
+		E55954202F65699E008D726E /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = E559541F2F65699E008D726E /* README.md */; };
+		E5A100022F66A000008D0002 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A100012F66A000008D0001 /* AboutView.swift */; };
+		E5A100042F66A000008D0004 /* AboutWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A100032F66A000008D0003 /* AboutWindowController.swift */; };
+		E5B8AB8C2F6564180031330F /* IOBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E5B8AB8B2F6564180031330F /* IOBluetooth.framework */; };
+		E5B8AB8E2F65641F0031330F /* IOBluetoothUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E5B8AB8D2F65641F0031330F /* IOBluetoothUI.framework */; };
+		E5BB62042F65C65A00AA72B6 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BB62032F65C65A00AA72B6 /* SettingsView.swift */; };
+		E5BB62062F65C67100AA72B6 /* SettingsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BB62052F65C67100AA72B6 /* SettingsWindowController.swift */; };
+		E5BB62482F65D3DC00AA72B6 /* BuildTimestamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BB62472F65D3DC00AA72B6 /* BuildTimestamp.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		E559541B2F6567C5008D726E /* BluetoothManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothManager.swift; sourceTree = "<group>"; };
+		E559541D2F6567D7008D726E /* DeviceMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceMenuView.swift; sourceTree = "<group>"; };
+		E559541F2F65699E008D726E /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		E5A100012F66A000008D0001 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		E5A100032F66A000008D0003 /* AboutWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutWindowController.swift; sourceTree = "<group>"; };
 		E5B8AB7C2F6560FE0031330F /* BlueSwitch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BlueSwitch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5B8AB8B2F6564180031330F /* IOBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOBluetooth.framework; path = System/Library/Frameworks/IOBluetooth.framework; sourceTree = SDKROOT; };
+		E5B8AB8D2F65641F0031330F /* IOBluetoothUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOBluetoothUI.framework; path = System/Library/Frameworks/IOBluetoothUI.framework; sourceTree = SDKROOT; };
+		E5BB62032F65C65A00AA72B6 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E5BB62052F65C67100AA72B6 /* SettingsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindowController.swift; sourceTree = "<group>"; };
+		E5BB62472F65D3DC00AA72B6 /* BuildTimestamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildTimestamp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E5B8AB902F6564E10031330F /* Exceptions for "BlueSwitch" folder in "BlueSwitch" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E5B8AB7B2F6560FE0031330F /* BlueSwitch */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		E5B8AB7E2F6560FE0031330F /* BlueSwitch */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E5B8AB902F6564E10031330F /* Exceptions for "BlueSwitch" folder in "BlueSwitch" target */,
+			);
 			path = BlueSwitch;
 			sourceTree = "<group>";
 		};
@@ -23,6 +59,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E5B8AB8C2F6564180031330F /* IOBluetooth.framework in Frameworks */,
+				E5B8AB8E2F65641F0031330F /* IOBluetoothUI.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,7 +71,16 @@
 			isa = PBXGroup;
 			children = (
 				E5B8AB7E2F6560FE0031330F /* BlueSwitch */,
+				E5B8AB8A2F6564180031330F /* Frameworks */,
 				E5B8AB7D2F6560FE0031330F /* Products */,
+				E5A100012F66A000008D0001 /* AboutView.swift */,
+				E5A100032F66A000008D0003 /* AboutWindowController.swift */,
+				E559541B2F6567C5008D726E /* BluetoothManager.swift */,
+				E559541D2F6567D7008D726E /* DeviceMenuView.swift */,
+				E559541F2F65699E008D726E /* README.md */,
+				E5BB62032F65C65A00AA72B6 /* SettingsView.swift */,
+				E5BB62052F65C67100AA72B6 /* SettingsWindowController.swift */,
+				E5BB62472F65D3DC00AA72B6 /* BuildTimestamp.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -45,6 +92,15 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		E5B8AB8A2F6564180031330F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E5B8AB8D2F65641F0031330F /* IOBluetoothUI.framework */,
+				E5B8AB8B2F6564180031330F /* IOBluetooth.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -52,6 +108,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = E5B8AB872F6560FF0031330F /* Build configuration list for PBXNativeTarget "BlueSwitch" */;
 			buildPhases = (
+				E5A100052F66A000008D0005 /* Generate Build Timestamp */,
 				E5B8AB782F6560FE0031330F /* Sources */,
 				E5B8AB792F6560FE0031330F /* Frameworks */,
 				E5B8AB7A2F6560FE0031330F /* Resources */,
@@ -109,16 +166,47 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E55954202F65699E008D726E /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		E5A100052F66A000008D0005 /* Generate Build Timestamp */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Generate Build Timestamp";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/BuildTimestamp.swift",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "TIMESTAMP=$(date -u +\"%Y-%m-%d %H:%M:%S UTC\")\necho \"let buildTimestamp = \\\"$TIMESTAMP\\\"\" > \"$SRCROOT/BuildTimestamp.swift\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		E5B8AB782F6560FE0031330F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E5A100022F66A000008D0002 /* AboutView.swift in Sources */,
+				E5A100042F66A000008D0004 /* AboutWindowController.swift in Sources */,
+				E5BB62042F65C65A00AA72B6 /* SettingsView.swift in Sources */,
+				E5BB62482F65D3DC00AA72B6 /* BuildTimestamp.swift in Sources */,
+				E559541C2F6567C5008D726E /* BluetoothManager.swift in Sources */,
+				E5BB62062F65C67100AA72B6 /* SettingsWindowController.swift in Sources */,
+				E559541E2F6567D7008D726E /* DeviceMenuView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -248,22 +336,37 @@
 		E5B8AB882F6560FF0031330F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = PBC57F4784;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = YES;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BlueSwitch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BlueSwitch;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = sit3.BlueSwitch;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -280,22 +383,37 @@
 		E5B8AB892F6560FF0031330F /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = PBC57F4784;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = YES;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BlueSwitch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = BlueSwitch;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = sit3.BlueSwitch;
 				PRODUCT_NAME = "$(TARGET_NAME)";

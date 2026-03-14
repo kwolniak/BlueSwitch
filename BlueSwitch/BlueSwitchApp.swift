@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct BlueSwitchApp: App {
+    @State private var manager = BluetoothManager()
+
     var body: some Scene {
-        WindowGroup {
-            ContentView()
+        MenuBarExtra("BlueSwitch", systemImage: "keyboard") {
+            DeviceMenuView(manager: manager)
         }
     }
 }
